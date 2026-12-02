@@ -5,9 +5,9 @@ Biggest first. `requirements.md` is the spec; this is the work queue. Smaller it
 
 ## Release
 
-0. **0.0.6 released (2026-11-22),** with cimo 0.0.6 (a NaN-sign miscompile fixed on x86-64). The rule stays: the README, site and
+0. **0.0.7 released (2026-12-02),** with cimo 0.0.6: preflight's (disk) mark, the CLI from cimo.cli. The rule stays: the README, site and
    docs describe the released version, and a feature on `main` but not on PyPI is released the same day or marked
-   "from 0.0.7" wherever it's mentioned (`AGENTS.md`). `tests/test_version.py` checks the version agrees everywhere it's written.
+   "from 0.0.8" wherever it's mentioned (`AGENTS.md`). `tests/test_version.py` checks the version agrees everywhere it's written.
 
 ## Object model: what's left
 
